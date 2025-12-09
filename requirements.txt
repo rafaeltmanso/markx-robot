@@ -1,0 +1,6 @@
+pymongo==4.15.5
+robotframework==7.3.2
+robotframework-appiumlibrary==3.1
+
+
+
